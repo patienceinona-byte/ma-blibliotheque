@@ -1,24 +1,37 @@
+
 {
   "book": [
     {
       "id": "1",
       "title": "Le Petit Prince",
-      "author": "Antoine de Saint-Exupéry"
+      "author": "Antoine de Saint-Exupéry",
+      "year": 1943,
+      "summary": "Un jeune prince voyage de planète en planète et découvre l'amitié, l'amour et le sens de la vie."
+      
     },
     {
       "id": "2",
       "title": "Les Misérables",
-      "author": "victor hugo"
+      "author": "Victor Hugo",
+      "year": 1862,
+      "summary": "L'histoire de Jean Valjean, un ancien prisonnier qui cherche à reconstruire sa vie dans une société injuste."
+      
     },
     {
       "id": "3",
       "title": "Une si longue lettre",
-      "author": "Marcel Proust"
+      "author": "Mariama Bâ",
+      "year": 1979,
+      "summary": "À travers une longue lettre, Ramatoulaye raconte son expérience de l'amour, du mariage et de la condition des femmes."
+       
     },
     {
+      "id": "4",
       "title": "Le Pouvoir du Savoir",
       "author": "Patience Inona",
-      "id": "8tImXEZsIuc"
+      "year": "2025",
+      "summary": "Une exploration profonde du pouvoir du savoir et de son impact sur la société."
+      
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
