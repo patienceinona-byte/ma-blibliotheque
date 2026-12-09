@@ -1,0 +1,25 @@
+{
+  "book": [
+    {
+      "id": "1",
+      "title": "Le Petit Prince",
+      "author": "Antoine de Saint-Exupéry"
+    },
+    {
+      "id": "2",
+      "title": "Les Misérables",
+      "author": "victor hugo"
+    },
+    {
+      "id": "3",
+      "title": "Une si longue lettre",
+      "author": "Marcel Proust"
+    },
+    {
+      "title": "Le Pouvoir du Savoir",
+      "author": "Patience Inona",
+      "id": "8tImXEZsIuc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
